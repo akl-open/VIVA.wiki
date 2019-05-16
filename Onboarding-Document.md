@@ -1,5 +1,5 @@
 # VIVA 
-## (**V**oice **I**nvoked **V**irtual **A**ssistant)
+## (_V_oice _I_nvoked _V_irtual _A_ssistant)
 
 The aim of this Innovation challenge is to use virtual assistants to help customers get quick answers to basic questions relating to Auckland Libraries. Currently if a customer wants to know a particular library’s opening time, they need to either call up the library or go on to the library’s website. Currently if someone asks Google or Alexa the sites and times data reported is outside Council control and also returns non-Council library sites. Using VEVA this information can be presented to users in a quick and familiar interface.
 
